@@ -1,5 +1,16 @@
 # 年报新能源关注度分析系统
 
+
+## 相关链接
+通过网盘分享的文件：2001~2024年年报
+链接: https://pan.baidu.com/s/1alS-fCTMExJ70KREMrXNaQ?pwd=1u4w 提取码: 1u4w 
+--来自百度网盘超级会员v6的分享
+
+
+通过网盘分享的文件：word2vec_models
+链接: https://pan.baidu.com/s/1bfHteaDFYwkOG2zJP6K1Fw?pwd=pgz3 提取码: pgz3 
+--来自百度网盘超级会员v6的分享
+
 ## 1. 系统概述
 
 本系统是一个专门用于分析企业年报中对新能源相关内容关注度的Python工具，通过自动化处理多种格式的年报文件，提取关键章节并进行文本分析，最终量化企业对新能源领域的关注程度。
